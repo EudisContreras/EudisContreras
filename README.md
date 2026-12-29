@@ -1,22 +1,66 @@
-<h1 align="center">Hi 👋, I'm Eudis Contreras</h1>
-<h3 align="center">I am a systems engineering student in the Dominican Republic.</h3>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=eudiscontreras" alt="eudiscontreras" /></a> </p>
+# Eudis Contreras
 
-- 🔭 I’m currently working on **Juegos Didacticos Para Niños**
+### Systems Engineer · IT Infrastructure Analyst (Banking Sector) · Dominican Republic 🇩🇴
 
-- 📫 How to reach me **eudisleo29@gmail.com**
+Enterprise Networking · Linux & Windows Systems · Proxmox Homelab · Automation · Hardware & Android Kernel Engineering
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/eudis leonardys contreras" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="eudis leonardys contreras" height="30" width="40" /></a>
-</p>
+[![Email](https://img.shields.io/badge/Email-eudisleo29%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:eudisleo29@gmail.com)
+[![Location](https://img.shields.io/badge/Location-Dominican%20Republic-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)](#)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+</div>
 
+---
 
-<!---
-EudisContreras/EudisContreras is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### About Me
+
+Systems Engineer working as an **IT Infrastructure Analyst** in the banking sector. Focused on resilient network architectures, cross-platform systems administration, service monitoring, and practical automation. Outside of production infrastructure, I run a hands-on hardware/homelab environment covering virtualization, low-level Android ROM & Linux kernel compilation, PC tuning, and board-level electronics repair.
+
+---
+
+### Core Technical Domains
+
+| Domain | Focus Areas |
+| :--- | :--- |
+| **Networking & Security** | Cisco Catalyst (IOS-XE), FortiGate firewalls, MikroTik routing, VLAN design, subnetting, L2/L3 troubleshooting |
+| **Systems & Virtualization** | Windows 11 / Server, Debian 12, Linux Mint, Ubuntu (WSL2), Proxmox VE, macOS VMs, service administration & monitoring |
+| **Automation & Scripting** | PowerShell, Bash, Python, CLI/AI workflow automation, Telegram bots, Windows Task Scheduler & systemd services |
+| **Android & Low-Level Lab** | AOSP / LineageOS / crDroid source builds, Linux kernel tuning & LTO compilation (EAS/schedutil, thermal & audio HAL patching) |
+| **Hardware & Electronics** | Custom PC builds, tuning & benchmarking, thermal engineering, multimeter & boardview diagnostics, microsoldering |
+
+---
+
+### Tech Stack & Tools
+
+**Infrastructure, OS & Networking**
+
+![Cisco](https://img.shields.io/badge/Cisco%20IOS--XE-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Fortinet](https://img.shields.io/badge/FortiGate-EE3124?style=flat-square&logo=fortinet&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox%20VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian%2012-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-87CF3E?style=flat-square&logo=linuxmint&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu%20%2F%20WSL2-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows%2011%20Pro-0078D6?style=flat-square&logo=windows11&logoColor=white)
+
+**Scripting, Automation & Development**
+
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Android](https://img.shields.io/badge/AOSP%20%2F%20Kernel-3DDC84?style=flat-square&logo=android&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20SQL-F80000?style=flat-square&logo=oracle&logoColor=white)
+
+---
+
+### Current Lab & Side Projects
+
+- **Android Custom ROM & Kernel Engineering:** Maintaining custom **crDroid / LineageOS** source builds and **LTO-compiled EAS Linux kernels** (`HZ_300`, `deadline` UFS I/O, WireGuard, custom audio/thermal calibration) for legacy Qualcomm Snapdragon hardware.
+- **Infrastructure & AI Automation:** Building local headless CLI/Telegram bridges and cross-platform PowerShell/Bash diagnostic tooling for workstation & homelab management.
+- **Homelab & Virtualization:** Self-hosted services, monitoring stacks, and multi-OS testbeds running on Proxmox VE.

@@ -6,7 +6,7 @@
 
 Enterprise Networking · Linux & Windows Systems · Proxmox Homelab · Automation · Hardware & Android Kernel Engineering
 
-[![Email](https://img.shields.io/badge/Email-eudisleo29%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:eudisleo29@gmail.com)
+[![Email](https://img.shields.io/badge/Email-eudiscontreras1329%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:eudiscontreras1329@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Dominican%20Republic-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)](#)
 
 </div>
